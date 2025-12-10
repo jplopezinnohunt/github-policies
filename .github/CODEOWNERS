@@ -1,0 +1,17 @@
+# This file defines the code owners for this repository.
+# Syntax: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owner for everything
+*       @jplopezinnhunt
+
+# JavaScript/TypeScript
+*.js    @jplopezinnhunt
+*.ts    @jplopezinnhunt
+*.tsx   @jplopezinnhunt
+
+# Infrastructure
+*.bicep @jplopezinnhunt
+*.tf    @jplopezinnhunt
+
+# Workflows
+.github/workflows/  @jplopezinnhunt

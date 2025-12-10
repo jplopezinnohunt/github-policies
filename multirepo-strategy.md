@@ -41,7 +41,13 @@ jobs:
       project_path: 'src/MyProject.csproj'
 ```
 
-### 4. Secrets Management
+### 4. Code Ownership (CODEOWNERS)
+To enforce code review standards, every repository must include a `.github/CODEOWNERS` file.
+- **Location**: `.github/CODEOWNERS`
+- **Purpose**: Automatically requests reviews from the designated owners when a PR touches their files.
+- **Standard**: The `github-policies` repo contains a template. As a baseline, `@jplopezinnhunt` should be the default owner.
+
+### 5. Secrets Management
 - **Do not store secrets in GitHub Secrets** if possible.
 - Use **Azure Key Vault** referenced by Managed Identity during deployment.
 - If GitHub Secrets are needed (e.g., Azure Login Creds), set them at the **Organization Level** in GitHub to share across repos.
